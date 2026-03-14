@@ -1,0 +1,46 @@
+body {
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    background:#12121a;
+    color:#ffffff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.success-container {
+    background:#1a1a24;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.7);
+    text-align:center;
+}
+
+.success-container h1 {
+    font-size:32px;
+    color:#00ff7f; /* зелений колір тексту */
+    margin-bottom:20px;
+}
+
+.success-container p {
+    font-size:18px;
+    margin-bottom:30px;
+    color:#cfcfd8;
+}
+
+.success-container button {
+    padding:12px 26px;
+    font-size:16px;
+    background:#2a2a3a;
+    color:#ffffff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.25s;
+}
+
+.success-container button:hover {
+    background:#3a3a50;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ти знав?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="popup" class="popup"></div>
+
+<header class="header">
+    <h1 class="site-title">Ти знав?</h1>
+    <nav class="menu">
+        <a href="index.html">Головна</a>
+        <a href="#">Коти</a>
+        <a href="#">Факти</a>
+        <a href="login.html">Реєстрація</a>
+    </nav>
+</header>
+
+<div class="container">
+<h2>Кіт Марсік</h2>
+<p>Марсік — шотландський кіт породи <strong>Scottish Fold</strong>. Спокійний та ласкавий.</p>
+
+<div class="cats">
+
+<div class="cat">
+<img src="https://placekitten.com/300/200" alt="Шотландський кіт">
+<h3>Шотландський кіт</h3>
+<p class="short-info">Спокійний кіт з маленькими складеними вушками.</p>
+<p class="full-info" style="display:none;">
+Порода: Scottish Fold<br>
+Вік: 12–15 років<br>
+Характер: Лагідний, спокійний, любить компанію<br>
+Особливості: Складені вушка, круглі очі
+</p>
+<button onclick="showMore(this)">Дізнатися більше</button>
+</div>
+
+<div class="cat">
+<img src="https://placekitten.com/301/200" alt="Британський короткошерстий">
+<h3>Британський короткошерстий</h3>
+<p class="short-info">Одна з найпопулярніших порід котів.</p>
+<p class="full-info" style="display:none;">
+Порода: British Shorthair<br>
+Вік: 12–20 років<br>
+Характер: Спокійний, незалежний<br>
+Особливості: Пухнаста шерсть, кругле обличчя
+</p>
+<button onclick="showMore(this)">Дізнатися більше</button>
+</div>
+
+</div>
+
+<a href="login.html"><button>Зареєструватися щоб дізнатися більше</button></a>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>
